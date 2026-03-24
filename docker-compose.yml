@@ -1,6 +1,6 @@
 services:
   postgres:
-    image: postgres:16
+    image: postgres:15
     container_name: contactkeeper_db
     environment:
       POSTGRES_USER: ${DB_USER:-contactuser}
@@ -61,6 +61,7 @@ services:
     container_name: contactkeeper_nginx
     ports:
       - "80:80"
+      - "443:443"
     networks:
       - contact_network
     depends_on:

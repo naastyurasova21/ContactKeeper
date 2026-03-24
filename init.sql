@@ -48,4 +48,3 @@ INSERT INTO contacts (last_name, first_name, middle_name, phone_number, note, co
     ('Dubois', 'Claire', NULL, '+33142278186', 'Незнакомка из Франции', 'Другое'),
     ('Silva', 'Mateus', NULL, '+5511912345678', 'По работе из Бразилии', 'Работа'),
     ('Bjornosiva', 'Mila', NULL, '+3545885522', 'Классно печёт торты', 'Сервис');
-
